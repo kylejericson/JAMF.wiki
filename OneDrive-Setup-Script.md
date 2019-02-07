@@ -1,0 +1,1 @@
+Important OneDrive must already be setup on the users account before running. This will also look to see if the user has folders in their OneDrive like Desktop and will rename and move them to keep the files. I have been using this script for the last year will very few issues.
