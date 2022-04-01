@@ -1,1 +1,1 @@
-Welcome to the JAMF wiki!
+This is a Wiki used for guides.
